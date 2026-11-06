@@ -23,6 +23,10 @@
 
 당초 질문은 "국가별 CLV 분포를 기준으로 투자 대상 국가를 발굴"하는 것이었으나, 분석 도중 **비영국 국가의 표본이 극히 제한적**이라는 한계를 확인했습니다. 분석 가능한 표본(30명 이상)을 지닌 국가는 UK, Germany, France뿐이었고, UK가 전체의 96%를 차지해 나머지 국가는 대부분 10명 이하 소표본이었습니다. 이에 따라 목적을 **"영국과 비영국 국가 간 고객가치 차이를 교차분석하여 비영국 국가 투자의 필요성 여부를 판단"**하는 방향으로 조정했습니다.
 
+## 태블로 일부 EDA 과정 시각화 링크
+
+- [태블로](https://public.tableau.com/views/usi_online_retail_visualization/sheet1?:language=ko-KR&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
 ## 데이터
 
 **UCI Online Retail II** — [UCI 링크](https://archive.ics.uci.edu/dataset/502/online+retail+ii) / [Kaggle 미러](https://www.kaggle.com/datasets/mashlyn/online-retail-ii-uci)
